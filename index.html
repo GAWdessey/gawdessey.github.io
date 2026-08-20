@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daaymn.co — independent Android app studio</title>
+<meta name="description" content="Daaymn.co is an independent Android app studio based in South Africa. Publisher of Daaymn: Dating & Local Singles on Google Play.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Daaymn.co — independent Android app studio">
+<meta property="og:description" content="Independent Android studio in South Africa. Publisher of Daaymn: Dating & Local Singles.">
+<meta property="og:url" content="https://gawdessey.github.io/">
+<meta property="og:image" content="https://play-lh.googleusercontent.com/RCz8UKwHGer68P1IXi6FfhuO_wXCVRlikECfQ6ribX1CV57JefKqdH9gdUKrBw7A_n2-wkT3ko2ELuWaZk5jL34=s512">
+<meta name="theme-color" content="#08080a">
+<link rel="icon" href="https://play-lh.googleusercontent.com/RCz8UKwHGer68P1IXi6FfhuO_wXCVRlikECfQ6ribX1CV57JefKqdH9gdUKrBw7A_n2-wkT3ko2ELuWaZk5jL34=s96">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&family=Pacifico&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#08080a;--ink:#fff;--muted:#a3a3b0;--dim:#6a6a78;
+  --pink:#ff2fd0;--mag:#c840f0;--vio:#9a5cf0;--blue:#4a8ef0;
+  --card:#121218;--line:#242430;
+  --grad:linear-gradient(135deg,var(--mag) 0%,var(--vio) 48%,var(--blue) 100%)}
+*{box-sizing:border-box}
+html{color-scheme:dark;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.62;
+  font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px}
+a{color:inherit}
+.script{font-family:Pacifico,cursive;color:var(--pink)}
+
+header{position:sticky;top:0;z-index:20;background:rgba(8,8,10,.82);
+  backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:14px;padding:16px 0}
+.logo{font-family:Pacifico,cursive;font-size:1.3rem;
+  background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.nav .sp{flex:1}
+.nav a.lnk{color:var(--muted);text-decoration:none;font-weight:600;font-size:.92rem}
+.nav a.lnk:hover{color:#fff}
+
+.hero{position:relative;overflow:hidden;padding:92px 0 56px}
+.hero::before{content:"";position:absolute;left:50%;top:-280px;width:840px;height:620px;
+  transform:translateX(-50%);pointer-events:none;filter:blur(20px);
+  background:radial-gradient(closest-side,rgba(200,64,240,.24),rgba(74,142,240,.1) 55%,transparent 75%)}
+.eyebrow{position:relative;display:inline-block;font-size:.76rem;font-weight:800;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--vio);border:1px solid #33264a;border-radius:999px;
+  padding:6px 14px;margin-bottom:22px}
+h1{position:relative;margin:0 0 20px;font-weight:900;letter-spacing:-.04em;
+  font-size:clamp(2.3rem,6vw,4rem);line-height:1.03}
+.sub{position:relative;color:var(--muted);font-size:clamp(1.02rem,2vw,1.24rem);max-width:620px;margin:0 0 30px}
+.btn{display:inline-flex;align-items:center;gap:9px;background:var(--grad);color:#fff;
+  text-decoration:none;font-weight:800;padding:14px 28px;border-radius:999px;
+  box-shadow:0 8px 26px rgba(200,64,240,.3)}
+.btn:hover{filter:brightness(1.09)}
+.btn.ghost{background:transparent;border:1px solid var(--line);box-shadow:none;color:var(--muted)}
+.btn.ghost:hover{color:#fff;border-color:#3a3a48}
+.row{position:relative;display:flex;gap:12px;flex-wrap:wrap}
+
+section{padding:70px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(1.6rem,3.6vw,2.3rem);font-weight:900;letter-spacing:-.03em;margin:0 0 10px}
+.lede{color:var(--muted);margin:0 0 34px;max-width:620px}
+
+.app{display:flex;gap:24px;align-items:flex-start;background:var(--card);
+  border:1px solid var(--line);border-radius:20px;padding:28px}
+.app img{width:88px;height:88px;border-radius:22px;flex:0 0 auto}
+.app h3{margin:0 0 6px;font-size:1.3rem;font-weight:900;letter-spacing:-.02em}
+.app p{margin:0 0 16px;color:var(--muted)}
+.pill{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;
+  color:#7ee0a8;border:1px solid #1f4433;background:#0f2419;border-radius:999px;padding:3px 10px;margin-bottom:10px}
+.pill.soon{color:#c9a7f5;border-color:#33264a;background:#160f24}
+
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-top:26px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card h4{margin:0 0 6px;font-size:1rem;font-weight:800}
+.card p{margin:0;color:var(--muted);font-size:.93rem}
+
+.contact a{color:#c9a7f5}
+footer{border-top:1px solid var(--line);padding:42px 0 60px;color:var(--muted);font-size:.92rem}
+.frow{display:flex;flex-wrap:wrap;gap:20px;align-items:center}
+footer a{text-decoration:none;font-weight:600;color:var(--muted)}
+footer a:hover{color:#fff}
+.fsp{flex:1}
+.fine{margin-top:16px;color:#4e4e5c;font-size:.83rem}
+@media(max-width:620px){ .app{flex-direction:column} .nav a.lnk{display:none} }
+</style>
+</head>
+<body>
+
+<header><div class="wrap nav">
+  <span class="logo">Daaymn.co</span>
+  <span class="sp"></span>
+  <a class="lnk" href="#apps">Apps</a>
+  <a class="lnk" href="#about">About</a>
+  <a class="lnk" href="#contact">Contact</a>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <span class="eyebrow">Independent Android studio · South Africa</span>
+  <h1>We build apps that<br>respect the person<br><span class="script">using them.</span></h1>
+  <p class="sub">Daaymn.co is a small independent studio. We publish on Google Play, we answer our own email, and we build the privacy in rather than bolt it on.</p>
+  <div class="row">
+    <a class="btn" href="#apps">See our apps</a>
+    <a class="btn ghost" href="mailto:daaymnco@gmail.com">Get in touch</a>
+  </div>
+</div></div>
+
+<section id="apps"><div class="wrap">
+  <h2>Our apps</h2>
+  <p class="lede">Live on Google Play, built and maintained in-house.</p>
+
+  <div class="app">
+    <img src="https://play-lh.googleusercontent.com/RCz8UKwHGer68P1IXi6FfhuO_wXCVRlikECfQ6ribX1CV57JefKqdH9gdUKrBw7A_n2-wkT3ko2ELuWaZk5jL34=s176" alt="Daaymn app icon">
+    <div>
+      <span class="pill">Live on Google Play</span>
+      <h3>Daaymn: Dating &amp; Local Singles</h3>
+      <p>Meet local singles near you in real time. End-to-end encrypted chat using keys generated on your own device, face-verified profiles, and honest stats instead of vanity scores.</p>
+      <div class="row">
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.daaymn.daaymn">Google Play</a>
+        <a class="btn ghost" href="https://gawdessey.github.io/Daaymn/">Product site</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card"><span class="pill soon">In testing</span>
+      <h4>Chameleon</h4><p>Currently in closed testing on Google Play.</p></div>
+    <div class="card"><span class="pill soon">In testing</span>
+      <h4>Emotional Compass</h4><p>Currently in closed testing on Google Play.</p></div>
+  </div>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <h2>About the studio</h2>
+  <p class="lede">One developer, real apps, shipped to production.</p>
+  <div class="grid">
+    <div class="card"><h4>Where we are</h4><p>Johannesburg, South Africa. Everything is built and supported from here.</p></div>
+    <div class="card"><h4>How we build</h4><p>Flutter for the app, Supabase for the backend, and cryptography that runs on the user's device rather than on our server.</p></div>
+    <div class="card"><h4>How we're funded</h4><p>Free apps supported by advertising and optional in-app purchases. No subscriptions holding features hostage.</p></div>
+    <div class="card"><h4>Support</h4><p>Email reaches a person, not a ticket queue. We answer.</p></div>
+  </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p class="lede">Press, partnerships, ad-network verification, user support or a privacy request — one address, and it is read.</p>
+  <a class="btn" href="mailto:daaymnco@gmail.com">daaymnco@gmail.com</a>
+  <div class="grid">
+    <div class="card"><h4>Google Play developer</h4><p>Daaymn.co</p></div>
+    <div class="card"><h4>Advertising</h4><p><a href="/app-ads.txt" style="color:#c9a7f5">app-ads.txt</a> is published at the root of this domain.</p></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="frow">
+    <span class="logo" style="font-size:1.1rem">Daaymn.co</span>
+    <span class="fsp"></span>
+    <a href="https://gawdessey.github.io/Daaymn/">Daaymn</a>
+    <a href="https://gawdessey.github.io/Daaymn/privacy-policy.html">Privacy</a>
+    <a href="/app-ads.txt">app-ads.txt</a>
+    <a href="mailto:daaymnco@gmail.com">Contact</a>
+  </div>
+  <div class="fine">© 2026 Daaymn.co · Johannesburg, South Africa. Google Play and the Google Play logo are trademarks of Google LLC.</div>
+</div></footer>
+
+</body>
+</html>
